@@ -1,0 +1,14 @@
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.GeneratedMSBuildEditorConfig.editorconfig
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.AssemblyInfoInputs.cache
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.AssemblyInfo.cs
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.csproj.CoreCompileInputs.cache
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/bin/Debug/net8.0/PruebaC-sharp_IsaiAriza
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/bin/Debug/net8.0/PruebaC-sharp_IsaiAriza.deps.json
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/bin/Debug/net8.0/PruebaC-sharp_IsaiAriza.runtimeconfig.json
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/bin/Debug/net8.0/PruebaC-sharp_IsaiAriza.dll
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/bin/Debug/net8.0/PruebaC-sharp_IsaiAriza.pdb
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.dll
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/refint/PruebaC-sharp_IsaiAriza.dll
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.pdb
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/PruebaC-sharp_IsaiAriza.genruntimeconfig.cache
+/home/Coder/RiderProjects/PruebaC-sharp_IsaiAriza/PruebaC-sharp_IsaiAriza/obj/Debug/net8.0/ref/PruebaC-sharp_IsaiAriza.dll

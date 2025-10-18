@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PruebaC-sharp_IsaiAriza/1.0.0": {
+        "runtime": {
+          "PruebaC-sharp_IsaiAriza.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PruebaC-sharp_IsaiAriza/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
